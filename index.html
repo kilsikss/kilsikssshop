@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мой первый сайт</title>
+    <link rel="stylesheet" 
+href="style.css">
+</head>
+<body>
+    <header class="header">
+    <div class="logo">MY SITE</div>
+
+    <nav>
+        <a href="#">Главная</a>
+        <a href="#about">Обо мне</a>
+        <a href="#contacts">Контакты</a>
+    </nav>
+</header>
+<section class="hero">
+    <h1>Привет, я веб-разработчик!</h1>
+
+    <p>Я создаю современные и красивые сайты.</p>
+
+    <button>Мои работы</button>
+    <button>Связаться</button>
+</section>
+<div class="product-list">
+
+    <div class="product">
+        <img src="https://placehold.co/300x200?text=Headphones" alt="Наушники">
+        <h3>Наушники</h3>
+        <p>Качественный звук</p>
+        <strong>1200 грн</strong>
+        <button>Купить</button>
+    </div>
+
+    <div class="product">
+        <img src="https://placehold.co/300x200?text=Keyboard" alt="Клавиатура">
+        <h3>Клавиатура</h3>
+        <p>Для игр и работы</p>
+        <strong>1800 грн</strong>
+        <button>Купить</button>
+    </div>
+
+    <div class="product">
+        <img src="https://placehold.co/300x200?text=Mouse" alt="Мышка">
+        <h3>Мышка</h3>
+        <p>Удобная игровая мышь</p>
+        <strong>900 грн</strong>
+        <button>Купить</button>
+    </div>
+
+</div>
+</section>
+    <h1>Привет! Это мой первый сайт!</h1>
+
+    <p>Я учусь создавать сайты с нуля.</p>
+<div class="card">
+    <h2>Обо мне</h2>
+    <p>Я начинающий веб-разработчик.</p>
+    <p>Я учусь создавать красивые сайты.</p>
+    <p>Моя цель — стать профессионалом!</p>
+</div>
+
+    <p>В будущем я хочу стать веб-разработчиком.</p>
+
+    <button>Нажми меня</button>
+
+</body>
+</html>
+<p>Моё хобби — компьютерные игры.</p>
+<button>Связаться со мной</button>
+.card {
+    background-color: #1e293b;
+    padding: 30px;
+    margin: 30px auto;
+    max-width: 500px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.card h2 {
+    color: #38bdf8;
+}
+
+.card p {
+    color: white;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #1e293b;
+    border-radius: 15px;
+    margin-bottom: 40px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #38bdf8;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #cbd5e1;
+    margin-bottom: 30px;
+}
+
+.hero button {
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    transform: scale(1.08);
+    background-color: #0ea5e9;
+}
+.products {
+    padding: 40px 20px;
+}
+
+.products h2 {
+    text-align: center;
+    color: #38bdf8;
+    font-size: 32px;
+}
+
+.product-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.product {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    width: 200px;
+    text-align: center;
+}
+
+.product strong {
+    display: block;
+    color: #38bdf8;
+    margin: 15px;
+}
+
+.product button:hover {
+    transform: scale(1.05);
+}
+.product img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
